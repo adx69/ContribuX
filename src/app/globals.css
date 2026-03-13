@@ -1,0 +1,136 @@
+@import "tailwindcss" source("../");
+@import "tw-animate-css";
+@import "shadcn/tailwind.css";
+
+@custom-variant dark (&:is(.dark *));
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: "DM Sans Variable", sans-serif;
+  --font-mono: "DM Mono", monospace;
+  --font-serif: "Playfair Display Variable", Georgia, serif;
+  --color-sidebar-ring: var(--sidebar-ring);
+  --color-sidebar-border: var(--sidebar-border);
+  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+  --color-sidebar-accent: var(--sidebar-accent);
+  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+  --color-sidebar-primary: var(--sidebar-primary);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --color-sidebar: var(--sidebar);
+  --color-chart-5: var(--chart-5);
+  --color-chart-4: var(--chart-4);
+  --color-chart-3: var(--chart-3);
+  --color-chart-2: var(--chart-2);
+  --color-chart-1: var(--chart-1);
+  --color-ring: var(--ring);
+  --color-input: var(--input);
+  --color-border: var(--border);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-accent: var(--accent);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-muted: var(--muted);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-secondary: var(--secondary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-primary: var(--primary);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-popover: var(--popover);
+  --color-card-foreground: var(--card-foreground);
+  --color-card: var(--card);
+  --radius-sm: calc(var(--radius) * 0.6);
+  --radius-md: calc(var(--radius) * 0.8);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) * 1.4);
+  --radius-2xl: calc(var(--radius) * 1.8);
+  --radius-3xl: calc(var(--radius) * 2.2);
+  --radius-4xl: calc(var(--radius) * 2.6);
+}
+
+:root {
+  --background: #faf7f2;
+  --foreground: #1a1208;
+  --card: #fff9f0;
+  --card-foreground: #1a1208;
+  --popover: #fff9f0;
+  --popover-foreground: #1a1208;
+  --primary: #1a1208;
+  --primary-foreground: #faf7f2;
+  --secondary: #e6e0d4;
+  --secondary-foreground: #1a1208;
+  --muted: #e6e0d4;
+  --muted-foreground: #5c5346;
+  --accent: #e6e0d4;
+  --accent-foreground: #1a1208;
+  --destructive: #ef4444;
+  --destructive-foreground: #ffffff;
+  --border: #e6e0d4;
+  --input: #e6e0d4;
+  --ring: #1a1208;
+  --chart-1: #1a1208;
+  --chart-2: #3a2a1a;
+  --chart-3: #5c5346;
+  --chart-4: #8b8070;
+  --chart-5: #bdaf99;
+  --radius: 0.75rem;
+  --sidebar: #fff9f0;
+  --sidebar-foreground: #1a1208;
+  --sidebar-primary: #1a1208;
+  --sidebar-primary-foreground: #faf7f2;
+  --sidebar-accent: #e6e0d4;
+  --sidebar-accent-foreground: #1a1208;
+  --sidebar-border: #e6e0d4;
+  --sidebar-ring: #1a1208;
+}
+
+.dark {
+  --background: #1a1208;
+  --foreground: #faf7f2;
+  --card: #2a1f11;
+  --card-foreground: #faf7f2;
+  --popover: #2a1f11;
+  --popover-foreground: #faf7f2;
+  --primary: #faf7f2;
+  --primary-foreground: #1a1208;
+  --secondary: #3a2a1a;
+  --secondary-foreground: #faf7f2;
+  --muted: #3a2a1a;
+  --muted-foreground: #bdaf99;
+  --accent: #3a2a1a;
+  --accent-foreground: #faf7f2;
+  --destructive: #7f1d1d;
+  --destructive-foreground: #ffffff;
+  --border: #3a2a1a;
+  --input: #3a2a1a;
+  --ring: #faf7f2;
+  --chart-1: #faf7f2;
+  --chart-2: #e6e0d4;
+  --chart-3: #bdaf99;
+  --chart-4: #8b8070;
+  --chart-5: #5c5346;
+  --sidebar: #2a1f11;
+  --sidebar-foreground: #faf7f2;
+  --sidebar-primary: #faf7f2;
+  --sidebar-primary-foreground: #1a1208;
+  --sidebar-accent: #3a2a1a;
+  --sidebar-accent-foreground: #faf7f2;
+  --sidebar-border: #3a2a1a;
+  --sidebar-ring: #faf7f2;
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+  body {
+    @apply bg-background text-foreground;
+  }
+  html {
+    @apply font-sans;
+  }
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-serif;
+  }
+}

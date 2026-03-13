@@ -1,0 +1,26 @@
+# Dependencies and build output
+node_modules/
+.next/
+out/
+build/
+coverage/
+.vercel/
+*.tsbuildinfo
+next-env.d.ts
+
+# Local configuration
+.env
+.env.*
+!/.env
+!/.env.example
+*.pem
+*.key
+
+# Local tools and operating systems
+*.log
+.eslintcache
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+~$*
