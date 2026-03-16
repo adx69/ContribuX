@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&amp;family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&amp;family=DM+Mono:ital,wght@0,300;0,400;0,500;1,300;1,400;1,500&amp;family=Newsreader:ital,opsz,wght@0,6..72,200..800;1,6..72,200..800&amp;family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "surface-container": "#f6f4ec",
+                        "outline": "#818178",
+                        "tertiary": "#4f6b50",
+                        "surface-container-lowest": "#ffffff",
+                        "on-primary-fixed": "#4d1400",
+                        "secondary-dim": "#645640",
+                        "surface-container-highest": "#eae9dd",
+                        "surface-tint": "#ac4218",
+                        "on-primary-fixed-variant": "#7f2700",
+                        "secondary-fixed-dim": "#eedabe",
+                        "background": "#fffcf7",
+                        "on-primary-container": "#702100",
+                        "tertiary-fixed-dim": "#c8e8c6",
+                        "on-error": "#ffffff",
+                        "inverse-on-surface": "#9e9d98",
+                        "surface-dim": "#e3e3d6",
+                        "inverse-primary": "#fe7e4f",
+                        "error-dim": "#70030f",
+                        "error": "#b33938",
+                        "on-error-container": "#65000b",
+                        "primary-dim": "#9c370b",
+                        "secondary-container": "#fde8cb",
+                        "surface-container-high": "#f0eee5",
+                        "surface-variant": "#eae9dd",
+                        "surface": "#fffcf7",
+                        "primary-fixed-dim": "#ff9974",
+                        "on-surface-variant": "#64655c",
+                        "primary": "#ac4218",
+                        "error-container": "#f56965",
+                        "on-tertiary-fixed": "#314d34",
+                        "inverse-surface": "#0e0e0c",
+                        "on-tertiary-container": "#435f45",
+                        "on-tertiary": "#ffffff",
+                        "surface-bright": "#fffcf7",
+                        "secondary": "#71624c",
+                        "tertiary-fixed": "#d6f7d4",
+                        "tertiary-container": "#d6f7d4",
+                        "primary-fixed": "#ffad91",
+                        "on-secondary-container": "#63553f",
+                        "on-secondary-fixed-variant": "#6d5f48",
+                        "primary-container": "#ffad91",
+                        "on-background": "#373831",
+                        "surface-container-low": "#fcf9f3",
+                        "outline-variant": "#babaaf",
+                        "on-secondary-fixed": "#50432e",
+                        "tertiary-dim": "#435f45",
+                        "on-surface": "#373831",
+                        "secondary-fixed": "#fde8cb",
+                        "on-primary": "#ffffff",
+                        "on-tertiary-fixed-variant": "#4d694e",
+                        "on-secondary": "#ffffff"
+                    },
+                    fontFamily: {
+                        "headline": ["Newsreader"],
+                        "body": ["Plus Jakarta Sans"],
+                        "label": ["DM Mono"],
+                        "serif": ["Playfair Display"]
+                    },
+                    borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "2xl": "1rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        body {
+            background-image: radial-gradient(#1a120808 1px, transparent 1px);
+            background-size: 24px 24px;
+        }
+    </style>
+</head>
+<body class="bg-surface text-on-surface font-body selection:bg-primary-container selection:text-on-primary-container">
+<!-- Top Navigation Shell -->
+<header class="bg-[#fffcf7] dark:bg-stone-950 backdrop-blur-md bg-opacity-90 docked full-width top-0 sticky z-50 shadow-sm dark:shadow-none">
+<div class="flex justify-between items-center w-full px-8 py-4 max-w-7xl mx-auto">
+<div class="text-2xl font-bold font-['Playfair_Display'] text-[#373831] dark:text-[#fcf9f3]">
+                ContribuX
+            </div>
+<nav class="hidden md:flex items-center space-x-8">
+<a class="text-[#71624c] dark:text-stone-400 hover:text-[#ac4218] transition-colors font-['Newsreader'] italic text-lg tracking-tight" href="#">Home</a>
+<a class="text-[#ac4218] border-b-2 border-[#ac4218] pb-1 font-semibold font-['Newsreader'] italic text-lg tracking-tight" href="#">Explore Skills</a>
+<a class="text-[#71624c] dark:text-stone-400 hover:text-[#ac4218] transition-colors font-['Newsreader'] italic text-lg tracking-tight" href="#">Dashboard</a>
+<a class="text-[#71624c] dark:text-stone-400 hover:text-[#ac4218] transition-colors font-['Newsreader'] italic text-lg tracking-tight" href="#">Wallet</a>
+<a class="text-[#71624c] dark:text-stone-400 hover:text-[#ac4218] transition-colors font-['Newsreader'] italic text-lg tracking-tight" href="#">Profile</a>
+</nav>
+<div class="flex items-center space-x-4">
+<button class="material-symbols-outlined p-2 text-secondary hover:bg-[#f6f4ec] rounded-lg transition-all" data-icon="notifications">notifications</button>
+<button class="scale-95 active:scale-90 transition-transform bg-primary text-on-primary px-5 py-2 rounded-xl font-medium shadow-sm">Sign Up</button>
+</div>
+</div>
+<div class="bg-[#f6f4ec] dark:bg-stone-900 h-[1px] w-full"></div>
+</header>
+<main class="max-w-[960px] mx-auto px-6 py-16">
+<!-- Hero & Search Header -->
+<section class="mb-16">
+<h1 class="font-serif text-5xl font-bold text-on-surface mb-4 leading-tight">
+                Curated <span class="italic text-primary">Knowledge</span> Exchange
+            </h1>
+<p class="text-secondary text-lg mb-8 max-w-2xl leading-relaxed">
+                Unlock the collective wisdom of the atelier. Browse skills offered by fellow contributors and trade your time for theirs.
+            </p>
+<!-- Search Bar Component -->
+<div class="relative group">
+<div class="absolute inset-y-0 left-5 flex items-center pointer-events-none">
+<span class="material-symbols-outlined text-outline" data-icon="search">search</span>
+</div>
+<input class="w-full bg-surface-container-low border-none border-b-2 border-outline/20 py-5 pl-14 pr-6 rounded-xl focus:ring-0 focus:bg-surface-container-lowest focus:border-primary transition-all text-on-surface text-lg" placeholder="Search skills like Python, Guitar..." type="text"/>
+</div>
+<!-- Filter Chips -->
+<div class="flex flex-wrap gap-3 mt-8">
+<button class="bg-primary text-on-primary px-6 py-2 rounded-full text-xs font-label uppercase tracking-widest transition-all">All Skills</button>
+<button class="bg-surface-container-highest text-secondary px-6 py-2 rounded-full text-xs font-label uppercase tracking-widest hover:bg-surface-container transition-all">Programming</button>
+<button class="bg-surface-container-highest text-secondary px-6 py-2 rounded-full text-xs font-label uppercase tracking-widest hover:bg-surface-container transition-all">Music</button>
+<button class="bg-surface-container-highest text-secondary px-6 py-2 rounded-full text-xs font-label uppercase tracking-widest hover:bg-surface-container transition-all">Design</button>
+<button class="bg-surface-container-highest text-secondary px-6 py-2 rounded-full text-xs font-label uppercase tracking-widest hover:bg-surface-container transition-all">Language</button>
+<button class="bg-surface-container-highest text-secondary px-6 py-2 rounded-full text-xs font-label uppercase tracking-widest hover:bg-surface-container transition-all">Fitness</button>
+</div>
+</section>
+<!-- Listings Grid -->
+<div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+<!-- Skill Card 1 -->
+<article class="bg-surface-container-low rounded-2xl overflow-hidden hover:shadow-[0px_12px_32px_rgba(26,18,8,0.06)] hover:-translate-y-1 transition-all duration-300">
+<div class="p-8 pb-0">
+<div class="flex justify-between items-start mb-4">
+<span class="bg-surface-container-highest border-l-4 border-[#ac4218] px-3 py-1 text-[10px] font-label uppercase tracking-widest text-secondary">Programming</span>
+<div class="flex flex-col items-end">
+<span class="font-label text-primary font-bold text-lg">1</span>
+<span class="font-label text-[10px] uppercase text-outline">Credit/Hr</span>
+</div>
+</div>
+<h3 class="font-serif text-2xl font-bold text-on-surface mb-2">Python for Data Analysis</h3>
+<p class="text-secondary text-sm leading-relaxed mb-6 line-clamp-2">Master the art of pandas, numpy, and data visualization through hands-on project building.</p>
+</div>
+<div class="px-8 mb-8 flex items-center gap-2">
+<span class="material-symbols-outlined text-tertiary text-sm" data-icon="schedule">schedule</span>
+<span class="text-xs font-label text-secondary uppercase tracking-tight">60 Min Session</span>
+</div>
+<div class="bg-surface-container-high px-8 py-6 flex items-center justify-between">
+<div class="flex items-center gap-3">
+<img class="w-10 h-10 rounded-full object-cover" data-alt="Portrait of a male instructor" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAt5rItam_g0zRCE7lNgw-LR_JIoAxVmOOHaupIDNTR0yX4Zn3tepIbK-Mm_GSKXlfSwuLkqpYCtzs5i4Qo_w2FJMAj3ULTeMXTCqGLW1l3jP3mCkJ1LhHvSRYpoi3M3NLvgz8KAwbs31WLN0GkXoXiqJT6T1AkTlfaBSwNB4wumvVsAGaF_3SwzIXCKNkCsgs4_FInEVQG1hNMKPJZqLJ3ApSsPY4Z6LaxxrhAGa3lKlRPnkZCTMa3iE0bOUKFj5WeJejdN5JAbuzx"/>
+<div>
+<p class="text-sm font-bold text-on-surface">Julian Thorne</p>
+<p class="text-[10px] font-label uppercase text-outline">Senior Developer</p>
+</div>
+</div>
+<div class="flex gap-2">
+<button class="p-2 text-primary hover:bg-surface-container-highest rounded-lg transition-colors material-symbols-outlined" data-icon="info">info</button>
+<button class="bg-primary text-on-primary px-4 py-2 rounded-xl text-xs font-bold transition-transform active:scale-95">Book Session</button>
+</div>
+</div>
+</article>
+<!-- Skill Card 2 -->
+<article class="bg-surface-container-low rounded-2xl overflow-hidden hover:shadow-[0px_12px_32px_rgba(26,18,8,0.06)] hover:-translate-y-1 transition-all duration-300">
+<div class="p-8 pb-0">
+<div class="flex justify-between items-start mb-4">
+<span class="bg-surface-container-highest border-l-4 border-tertiary px-3 py-1 text-[10px] font-label uppercase tracking-widest text-secondary">Music</span>
+<div class="flex flex-col items-end">
+<span class="font-label text-primary font-bold text-lg">2</span>
+<span class="font-label text-[10px] uppercase text-outline">Credits/Hr</span>
+</div>
+</div>
+<h3 class="font-serif text-2xl font-bold text-on-surface mb-2">Classical Guitar Technique</h3>
+<p class="text-secondary text-sm leading-relaxed mb-6 line-clamp-2">Focus on fingerstyle mechanics, posture, and interpreting 19th-century Spanish compositions.</p>
+</div>
+<div class="px-8 mb-8 flex items-center gap-2">
+<span class="material-symbols-outlined text-tertiary text-sm" data-icon="schedule">schedule</span>
+<span class="text-xs font-label text-secondary uppercase tracking-tight">90 Min Session</span>
+</div>
+<div class="bg-surface-container-high px-8 py-6 flex items-center justify-between">
+<div class="flex items-center gap-3">
+<img class="w-10 h-10 rounded-full object-cover" data-alt="Portrait of a female instructor" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBKvPL7pAeGwLneLBsqPL8uwZl8prW24Jilf5JqUId1jcEddgPp319kmxfJ4Kqlm1tKz0XPs5MnfrpZo5fvf860zeIBYr7GgRaeAr_rqWYidZorFWogPzRniXPiptrd9RWeLk4-jeKvfh5S0bSMWyxbcSI1eLU5Y6BOhtsCGtd2QytKlRW9PBMYqK3Sv4Xdm0ntywpQrAXVYkaghG9t6oIH4y9YgKLF9ymw3zqwNR3Zhi4BRoZkXGY7gevD8J0r05fg_TQlz9vPfa2g"/>
+<div>
+<p class="text-sm font-bold text-on-surface">Elena Rossi</p>
+<p class="text-[10px] font-label uppercase text-outline">Conservatory Graduate</p>
+</div>
+</div>
+<div class="flex gap-2">
+<button class="p-2 text-primary hover:bg-surface-container-highest rounded-lg transition-colors material-symbols-outlined" data-icon="info">info</button>
+<button class="bg-primary text-on-primary px-4 py-2 rounded-xl text-xs font-bold transition-transform active:scale-95">Book Session</button>
+</div>
+</div>
+</article>
+<!-- Skill Card 3 -->
+<article class="bg-surface-container-low rounded-2xl overflow-hidden hover:shadow-[0px_12px_32px_rgba(26,18,8,0.06)] hover:-translate-y-1 transition-all duration-300">
+<div class="p-8 pb-0">
+<div class="flex justify-between items-start mb-4">
+<span class="bg-surface-container-highest border-l-4 border-secondary px-3 py-1 text-[10px] font-label uppercase tracking-widest text-secondary">Design</span>
+<div class="flex flex-col items-end">
+<span class="font-label text-primary font-bold text-lg">1</span>
+<span class="font-label text-[10px] uppercase text-outline">Credit/Hr</span>
+</div>
+</div>
+<h3 class="font-serif text-2xl font-bold text-on-surface mb-2">Editorial Layout Design</h3>
+<p class="text-secondary text-sm leading-relaxed mb-6 line-clamp-2">Learn the fundamentals of typography and grid systems for digital and print magazines.</p>
+</div>
+<div class="px-8 mb-8 flex items-center gap-2">
+<span class="material-symbols-outlined text-tertiary text-sm" data-icon="schedule">schedule</span>
+<span class="text-xs font-label text-secondary uppercase tracking-tight">45 Min Session</span>
+</div>
+<div class="bg-surface-container-high px-8 py-6 flex items-center justify-between">
+<div class="flex items-center gap-3">
+<img class="w-10 h-10 rounded-full object-cover" data-alt="Portrait of a male designer" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC6pivo5uSnkMgrB__Mxp6eI7J8Pqc67WpJey3UxVRzyeltDqaov2SJDfVE3efvnNPPJanHBQZx7DwqJVr3fsbGe5Auz3fhDv0UUK6RVFQ33-1gWKHev2GRf42gPaKKX1kcgXIwtt38EIFTQB2z5-ezb2dFaRG8Lw6uFKWm1iby4KwOhd8NrvwPO4TvOIvlSa-kSSmtrt-VL30EzfPnHc1R-kqSeAjULy6b-_V24mTIMesnrMXE0eI3Fzy635hOfOIpR5YHmK3oAHqF"/>
+<div>
+<p class="text-sm font-bold text-on-surface">Marcus Kinsley</p>
+<p class="text-[10px] font-label uppercase text-outline">Art Director</p>
+</div>
+</div>
+<div class="flex gap-2">
+<button class="p-2 text-primary hover:bg-surface-container-highest rounded-lg transition-colors material-symbols-outlined" data-icon="info">info</button>
+<button class="bg-primary text-on-primary px-4 py-2 rounded-xl text-xs font-bold transition-transform active:scale-95">Book Session</button>
+</div>
+</div>
+</article>
+<!-- Skill Card 4 -->
+<article class="bg-surface-container-low rounded-2xl overflow-hidden hover:shadow-[0px_12px_32px_rgba(26,18,8,0.06)] hover:-translate-y-1 transition-all duration-300">
+<div class="p-8 pb-0">
+<div class="flex justify-between items-start mb-4">
+<span class="bg-surface-container-highest border-l-4 border-error px-3 py-1 text-[10px] font-label uppercase tracking-widest text-secondary">Language</span>
+<div class="flex flex-col items-end">
+<span class="font-label text-primary font-bold text-lg">1</span>
+<span class="font-label text-[10px] uppercase text-outline">Credit/Hr</span>
+</div>
+</div>
+<h3 class="font-serif text-2xl font-bold text-on-surface mb-2">Conversational French</h3>
+<p class="text-secondary text-sm leading-relaxed mb-6 line-clamp-2">Immersive dialogue practice focusing on daily interactions and cultural nuances.</p>
+</div>
+<div class="px-8 mb-8 flex items-center gap-2">
+<span class="material-symbols-outlined text-tertiary text-sm" data-icon="schedule">schedule</span>
+<span class="text-xs font-label text-secondary uppercase tracking-tight">60 Min Session</span>
+</div>
+<div class="bg-surface-container-high px-8 py-6 flex items-center justify-between">
+<div class="flex items-center gap-3">
+<img class="w-10 h-10 rounded-full object-cover" data-alt="Portrait of a female tutor" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAxM9EgBDAvRqChjmhRKPJFYQED7FbfDXP7H6GfX1q4lem2asr-kb0EEypkguRQiovv3h0L5aeis-Sboo_oVIDGWdTWrsPKL1DIGyqdTRBd5RdsEh2VdE_iuafFM_XZC98PWbNo7e4XyMgcl6NvmUWEKxkps4qVnHbMlCFmYHdWEtKbvx8XL8abVR-k0ONNXs5qJyZGYJ1cFD9Pe-7P--nOpYLJEEDzYBhKYJ79KXGNEsnqw7mGVOuWXsieiIhMllfdAaTJXrnA1E1X"/>
+<div>
+<p class="text-sm font-bold text-on-surface">Sophie Laurent</p>
+<p class="text-[10px] font-label uppercase text-outline">Native Speaker</p>
+</div>
+</div>
+<div class="flex gap-2">
+<button class="p-2 text-primary hover:bg-surface-container-highest rounded-lg transition-colors material-symbols-outlined" data-icon="info">info</button>
+<button class="bg-primary text-on-primary px-4 py-2 rounded-xl text-xs font-bold transition-transform active:scale-95">Book Session</button>
+</div>
+</div>
+</article>
+</div>
+<!-- Load More Section -->
+<div class="mt-16 text-center">
+<button class="group inline-flex items-center gap-3 text-secondary hover:text-primary transition-colors">
+<span class="font-serif italic text-xl">View more opportunities</span>
+<span class="material-symbols-outlined group-hover:translate-y-1 transition-transform" data-icon="expand_more">expand_more</span>
+</button>
+</div>
+</main>
+<!-- Footer Shell -->
+<footer class="bg-[#fcf9f3] dark:bg-stone-900 w-full rounded-t-[16px] tonal-shift-level-1 flat no-line mt-20">
+<div class="flex flex-col items-center py-12 px-6 space-y-6 w-full">
+<div class="font-['Playfair_Display'] italic text-stone-600 dark:text-stone-400 text-2xl">ContribuX</div>
+<div class="flex space-x-8">
+<a class="text-[#818178] dark:text-stone-500 hover:text-[#ac4218] transition-colors font-['DM_Sans'] text-sm tracking-wide" href="#">About</a>
+<a class="text-[#818178] dark:text-stone-500 hover:text-[#ac4218] transition-colors font-['DM_Sans'] text-sm tracking-wide" href="#">Contact</a>
+<a class="text-[#818178] dark:text-stone-500 hover:text-[#ac4218] transition-colors font-['DM_Sans'] text-sm tracking-wide" href="#">Terms</a>
+<a class="text-[#818178] dark:text-stone-500 hover:text-[#ac4218] transition-colors font-['DM_Sans'] text-sm tracking-wide" href="#">Privacy</a>
+</div>
+<p class="text-[#818178] dark:text-stone-500 font-['DM_Sans'] text-xs opacity-80">© 2024 ContribuX. The Academic Atelier.</p>
+</div>
+</footer>
+</body></html>

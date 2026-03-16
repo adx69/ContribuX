@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Create New Listing | ContribuX</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,200..800;1,6..72,200..800&amp;family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&amp;family=DM+Mono:ital,wght@0,300;0,400;0,500;1,300;1,400;1,500&amp;family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&amp;family=Playfair+Display:ital,wght@0,400..900;1,400..900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "surface-container-highest": "#eae9dd",
+              "surface-bright": "#fffcf7",
+              "outline": "#818178",
+              "on-error-container": "#65000b",
+              "surface-container-lowest": "#ffffff",
+              "on-secondary-fixed-variant": "#6d5f48",
+              "on-primary-fixed-variant": "#7f2700",
+              "secondary-fixed-dim": "#eedabe",
+              "on-primary": "#ffffff",
+              "on-tertiary-fixed-variant": "#4d694e",
+              "tertiary-container": "#d6f7d4",
+              "secondary-dim": "#645640",
+              "tertiary-fixed-dim": "#c8e8c6",
+              "outline-variant": "#babaaf",
+              "on-secondary": "#ffffff",
+              "on-secondary-fixed": "#50432e",
+              "surface-variant": "#eae9dd",
+              "primary": "#ac4218",
+              "surface-container": "#f6f4ec",
+              "secondary-container": "#fde8cb",
+              "on-primary-container": "#702100",
+              "on-primary-fixed": "#4d1400",
+              "primary-dim": "#9c370b",
+              "surface-container-low": "#fcf9f3",
+              "error-container": "#f56965",
+              "inverse-on-surface": "#9e9d98",
+              "on-background": "#373831",
+              "surface-container-high": "#f0eee5",
+              "surface-dim": "#e3e3d6",
+              "inverse-surface": "#0e0e0c",
+              "error-dim": "#70030f",
+              "on-tertiary": "#ffffff",
+              "on-secondary-container": "#63553f",
+              "inverse-primary": "#fe7e4f",
+              "surface": "#fffcf7",
+              "error": "#b33938",
+              "tertiary-fixed": "#d6f7d4",
+              "surface-tint": "#ac4218",
+              "primary-fixed": "#ffad91",
+              "on-tertiary-fixed": "#314d34",
+              "secondary-fixed": "#fde8cb",
+              "on-surface": "#373831",
+              "on-tertiary-container": "#435f45",
+              "background": "#fffcf7",
+              "secondary": "#71624c",
+              "primary-fixed-dim": "#ff9974",
+              "primary-container": "#ffad91",
+              "tertiary": "#4f6b50",
+              "on-error": "#ffffff",
+              "on-surface-variant": "#64655c",
+              "tertiary-dim": "#435f45"
+            },
+            fontFamily: {
+              "headline": ["Playfair Display", "serif"],
+              "body": ["DM Sans", "sans-serif"],
+              "label": ["DM Mono", "monospace"],
+              "display": ["Playfair Display", "serif"]
+            },
+            borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "2xl": "1rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .grain-overlay {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: url('https://www.transparenttextures.com/patterns/natural-paper.png');
+            opacity: 0.03;
+            pointer-events: none;
+            z-index: 9999;
+        }
+        input:focus, select:focus, textarea:focus {
+            outline: none;
+            border-bottom: 2px solid #ac4218 !important;
+            background-color: #ffffff !important;
+        }
+    </style>
+</head>
+<body class="bg-surface text-on-background font-body selection:bg-primary-container selection:text-on-primary-container overflow-x-hidden">
+<div class="grain-overlay"></div>
+<!-- Navigation Shell (Suppressed based on Transactional Focus Rule) -->
+<!-- Applying "Focused Journey" suppression logic from instructions -->
+<main class="min-h-screen relative flex flex-col items-center justify-center py-12 px-4 md:px-8">
+<!-- Close/Back Action -->
+<div class="absolute top-8 left-8">
+<button class="flex items-center gap-2 text-secondary hover:text-primary transition-colors group">
+<span class="material-symbols-outlined text-xl">arrow_back</span>
+<span class="font-label uppercase tracking-widest text-xs">Exit Builder</span>
+</button>
+</div>
+<div class="max-w-7xl w-full grid grid-cols-1 lg:grid-cols-12 gap-12 items-start mt-12">
+<!-- Form Section -->
+<div class="lg:col-span-7 space-y-10">
+<header class="space-y-4">
+<span class="font-label text-primary text-xs uppercase tracking-[0.2em]">Contribution Entry</span>
+<h1 class="text-5xl md:text-6xl font-headline font-bold tracking-tight text-on-background">
+                        Offer your <span class="italic font-normal">craft</span> to the atelier.
+                    </h1>
+<p class="text-lg text-on-surface-variant max-w-xl leading-relaxed">
+                        Define a new barter listing. Share your knowledge with students like <span class="text-primary font-medium">Aditya</span> or <span class="text-primary font-medium">Sarthak</span> and earn time credits.
+                    </p>
+</header>
+<div class="bg-[#fff9f0] p-8 md:p-12 rounded-2xl shadow-sm border border-outline-variant/10 space-y-8">
+<!-- Validation Error Example (Visible only if needed) -->
+<div class="flex items-start gap-3 p-4 bg-error-container/20 rounded-xl border-l-4 border-error text-on-error-container">
+<span class="material-symbols-outlined">error</span>
+<div class="text-sm">
+<p class="font-semibold">Incomplete Information</p>
+<p class="opacity-80">Please ensure the Skill Title reflects your actual expertise before proceeding.</p>
+</div>
+</div>
+<form class="space-y-10">
+<!-- Skill Title -->
+<div class="space-y-2 group">
+<label class="font-label text-[10px] uppercase tracking-widest text-secondary font-bold" for="skill-title">Skill Title</label>
+<input class="w-full bg-surface-container-low border-b border-outline/20 px-0 py-4 text-2xl font-headline placeholder:text-outline-variant/50 transition-all" id="skill-title" placeholder="e.g., Python Tutoring" type="text"/>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+<!-- Category -->
+<div class="space-y-2">
+<label class="font-label text-[10px] uppercase tracking-widest text-secondary font-bold" for="category">Category</label>
+<select class="w-full bg-surface-container-low border-b border-outline/20 px-0 py-4 text-lg font-body appearance-none transition-all" id="category">
+<option disabled="" selected="" value="">Select a craft</option>
+<option>Programming</option>
+<option>Music Theory</option>
+<option>Graphic Design</option>
+<option>Academic Writing</option>
+<option>Language Exchange</option>
+</select>
+</div>
+<!-- Credits/Hour (Numeric Stepper) -->
+<div class="space-y-2">
+<label class="font-label text-[10px] uppercase tracking-widest text-secondary font-bold">Credits per Hour</label>
+<div class="flex items-center gap-4 bg-surface-container-low border-b border-outline/20 py-2">
+<button class="w-10 h-10 rounded-full flex items-center justify-center hover:bg-surface-container-highest transition-colors" type="button">
+<span class="material-symbols-outlined text-secondary">remove</span>
+</button>
+<span class="text-2xl font-label flex-1 text-center text-on-background">1.5</span>
+<button class="w-10 h-10 rounded-full flex items-center justify-center hover:bg-surface-container-highest transition-colors" type="button">
+<span class="material-symbols-outlined text-secondary">add</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Description -->
+<div class="space-y-2">
+<label class="font-label text-[10px] uppercase tracking-widest text-secondary font-bold" for="description">Detailed Description</label>
+<textarea class="w-full bg-surface-container-low border-b border-outline/20 px-0 py-4 text-lg font-body resize-none transition-all" id="description" placeholder="Describe how you can help others. Be specific about your experience..." rows="4"></textarea>
+</div>
+<!-- Action Buttons -->
+<div class="pt-6 flex flex-col md:flex-row gap-4">
+<button class="bg-primary text-on-primary px-8 py-4 rounded-xl font-body font-bold text-lg hover:shadow-xl hover:translate-y-[-2px] transition-all flex items-center justify-center gap-2" type="submit">
+                                Publish Listing
+                                <span class="material-symbols-outlined text-sm">send</span>
+</button>
+<button class="border border-outline-variant/30 text-secondary px-8 py-4 rounded-xl font-body font-semibold text-lg hover:bg-surface-container-highest transition-all" type="button">
+                                Save Draft
+                            </button>
+</div>
+</form>
+<!-- Validation Success Example -->
+<div class="flex items-center gap-3 p-4 bg-tertiary-container/30 rounded-xl border border-tertiary/20 text-on-tertiary-container">
+<span class="material-symbols-outlined text-tertiary">check_circle</span>
+<p class="text-sm font-medium">All inputs are properly formatted. Ready to publish.</p>
+</div>
+</div>
+</div>
+<!-- Preview Section -->
+<div class="lg:col-span-5 sticky top-12">
+<div class="space-y-6">
+<div class="flex items-center justify-between">
+<h3 class="font-label text-xs uppercase tracking-[0.2em] text-outline">Live Preview</h3>
+<div class="flex gap-1">
+<div class="w-2 h-2 rounded-full bg-primary animate-pulse"></div>
+<span class="text-[10px] font-label text-primary">SYNCING</span>
+</div>
+</div>
+<!-- The Card Preview -->
+<div class="bg-surface-container-low rounded-2xl overflow-hidden shadow-2xl shadow-on-background/5 border border-outline-variant/10">
+<div class="h-64 relative">
+<img alt="Skill Preview Image" class="w-full h-full object-cover" data-alt="Modern laptop with code on screen in a warm cafe" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDf5CBltTrtA2BLNUi1Q49IVUwX_Nyj034H1BF3vO-tW_gxpEJjxzvMXPs621jVuDMjTZVMWYbtsMegieLl4Rwt_Xj_w2VlGeYE1jnljfI41z6JM3XWk7eT-RcPpH7DKII-3ygrskP8D4EZ3jzVpEMJqZ7ngM3g5Q48DHP5RZkKHzdBcFgYCfGMKYYSlU6nmhznG966GzYBuD8ZF4_ZE43qIj03ubzb95FXf0HoIMW-qQiHsB4K6RgwlUMGRqzPfQRljBwnXGxkAev0"/>
+<div class="absolute top-4 left-4">
+<span class="bg-surface/90 backdrop-blur-md px-3 py-1 rounded-full text-[10px] font-label text-primary border border-primary/20">PROGRAMMING</span>
+</div>
+</div>
+<div class="p-8 space-y-6">
+<div class="flex justify-between items-start gap-4">
+<h2 class="text-3xl font-headline font-bold text-on-background leading-tight">Python Tutoring for Beginners</h2>
+<div class="bg-surface-container-highest px-4 py-2 rounded-xl border-l-4 border-primary">
+<p class="font-label text-xs text-secondary leading-none mb-1">CREDITS</p>
+<p class="font-label text-xl font-bold text-on-background">1.5<span class="text-sm font-normal opacity-50">/hr</span></p>
+</div>
+</div>
+<p class="text-on-surface-variant text-base leading-relaxed line-clamp-3">
+                                I've been working with Python for 4 years and can help you understand loops, data structures, and basic automation scripts. Perfect for Sarthak or anyone starting their journey.
+                            </p>
+<div class="pt-6 border-t border-outline-variant/15 flex items-center justify-between">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-full bg-secondary-container flex items-center justify-center overflow-hidden border border-outline-variant/20">
+<img alt="User Avatar" class="w-full h-full object-cover" data-alt="Portrait of a friendly male student" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDIcENN5jvvV9lz1VXbTnM4bc0du1LXwNIsJrYiyEXb54c7zGh-ElSHbimie36PEw5txKebSDqhDNUs5dm2qnI2_ZjRVFT6oNvbB5dzmmMmw9hTh4qMRqRfgbM8BvoPEvLd2UeiXKsS_s39N3BwD5mzONz8Pj-UMU03zZLjtJ8n_v7HfxmcNOO8xrwbOOaniezf0Tbs1GhwkRqd-bv3mLJRRVbbESm1DPSMyEj5Ds5hNcMe0L7eCC7RfwaUXgg4Fd778Dy55tfyeRml"/>
+</div>
+<div>
+<p class="text-sm font-bold text-on-background">Aditya Verma</p>
+<div class="flex items-center gap-1 text-tertiary">
+<span class="material-symbols-outlined text-[14px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="text-xs font-label">4.9 (12 exchanges)</span>
+</div>
+</div>
+</div>
+<span class="material-symbols-outlined text-outline">bookmark</span>
+</div>
+</div>
+</div>
+<!-- Tip Card -->
+<div class="bg-surface-container-high p-6 rounded-2xl border border-outline-variant/10 flex gap-4">
+<div class="w-10 h-10 rounded-full bg-secondary/10 flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-secondary">lightbulb</span>
+</div>
+<div class="space-y-1">
+<p class="text-sm font-bold text-on-background">Atelier Pro-Tip</p>
+<p class="text-xs text-on-surface-variant leading-relaxed">
+                                Listings with clear, high-quality images receive 3x more barter requests from the community.
+                            </p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</main>
+<!-- Footer Segment -->
+<footer class="w-full py-12 px-8 border-t border-outline-variant/15 bg-surface-container-low">
+<div class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-2 lg:flex lg:justify-between items-center gap-6">
+<div class="flex items-center gap-4">
+<span class="font-label uppercase tracking-widest text-secondary text-sm">ContribuX</span>
+<span class="h-4 w-[1px] bg-outline/20"></span>
+<p class="font-body text-sm text-on-surface-variant opacity-80">© 2024 The Academic Atelier for Time Exchange.</p>
+</div>
+<div class="flex flex-wrap gap-8">
+<a class="text-sm font-body text-secondary hover:text-primary transition-all underline decoration-primary/30 underline-offset-4" href="#">Privacy Policy</a>
+<a class="text-sm font-body text-secondary hover:text-primary transition-all" href="#">Terms of Service</a>
+<a class="text-sm font-body text-secondary hover:text-primary transition-all" href="#">Contact Support</a>
+</div>
+</div>
+</footer>
+</body></html>

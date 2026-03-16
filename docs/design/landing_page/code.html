@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>ContribuX | The Academic Atelier</title>
+<!-- Google Fonts -->
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;1,700&amp;family=Newsreader:ital,wght@0,400;1,400&amp;family=DM+Sans:wght@400;500;700&amp;family=DM+Mono&amp;family=Plus+Jakarta+Sans:wght@400;500;600&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<!-- Material Symbols -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              colors: {
+                "surface-container": "#f6f4ec",
+                "outline": "#818178",
+                "tertiary": "#4f6b50",
+                "surface-container-lowest": "#ffffff",
+                "on-primary-fixed": "#4d1400",
+                "secondary-dim": "#645640",
+                "surface-container-highest": "#eae9dd",
+                "surface-tint": "#ac4218",
+                "on-primary-fixed-variant": "#7f2700",
+                "secondary-fixed-dim": "#eedabe",
+                "background": "#fffcf7",
+                "on-primary-container": "#702100",
+                "tertiary-fixed-dim": "#c8e8c6",
+                "on-error": "#ffffff",
+                "inverse-on-surface": "#9e9d98",
+                "surface-dim": "#e3e3d6",
+                "inverse-primary": "#fe7e4f",
+                "error-dim": "#70030f",
+                "error": "#b33938",
+                "on-error-container": "#65000b",
+                "primary-dim": "#9c370b",
+                "secondary-container": "#fde8cb",
+                "surface-container-high": "#f0eee5",
+                "surface-variant": "#eae9dd",
+                "surface": "#fffcf7",
+                "primary-fixed-dim": "#ff9974",
+                "on-surface-variant": "#64655c",
+                "primary": "#ac4218",
+                "error-container": "#f56965",
+                "on-tertiary-fixed": "#314d34",
+                "inverse-surface": "#0e0e0c",
+                "on-tertiary-container": "#435f45",
+                "on-tertiary": "#ffffff",
+                "surface-bright": "#fffcf7",
+                "secondary": "#71624c",
+                "tertiary-fixed": "#d6f7d4",
+                "tertiary-container": "#d6f7d4",
+                "primary-fixed": "#ffad91",
+                "on-secondary-container": "#63553f",
+                "on-secondary-fixed-variant": "#6d5f48",
+                "primary-container": "#ffad91",
+                "on-background": "#373831",
+                "surface-container-low": "#fcf9f3",
+                "outline-variant": "#babaaf",
+                "on-secondary-fixed": "#50432e",
+                "tertiary-dim": "#435f45",
+                "on-surface": "#373831",
+                "secondary-fixed": "#fde8cb",
+                "on-primary": "#ffffff",
+                "on-tertiary-fixed-variant": "#4d694e",
+                "on-secondary": "#ffffff"
+              },
+              fontFamily: {
+                "headline": ["Newsreader"],
+                "body": ["Plus Jakarta Sans"],
+                "label": ["Inter"],
+                "editorial": ["Playfair Display"],
+                "mono-ledger": ["DM Mono"]
+              },
+              borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+            },
+          },
+        }
+      </script>
+<style>
+        .noise-overlay {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            pointer-events: none;
+            z-index: 9999;
+            opacity: 0.03;
+            background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.65' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)'/%3E%3C/svg%3E");
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .serif-italic { font-style: italic; }
+      </style>
+</head>
+<body class="bg-surface font-body text-on-background selection:bg-primary-container selection:text-on-primary-container">
+<div class="noise-overlay"></div>
+<!-- Top Navigation Bar -->
+<header class="docked full-width top-0 sticky z-50 bg-[#fffcf7] dark:bg-stone-950 backdrop-blur-md bg-opacity-90 shadow-sm dark:shadow-none">
+<div class="flex justify-between items-center w-full px-8 py-4 max-w-7xl mx-auto">
+<div class="text-2xl font-bold font-['Playfair_Display'] text-[#373831] dark:text-[#fcf9f3]">
+                ContribuX
+            </div>
+<nav class="hidden md:flex items-center space-x-8 font-['Newsreader'] italic text-lg tracking-tight">
+<a class="text-[#ac4218] border-b-2 border-[#ac4218] pb-1 font-semibold" href="#">Home</a>
+<a class="text-[#71624c] dark:text-stone-400 hover:text-[#ac4218] transition-colors" href="#">Explore Skills</a>
+<a class="text-[#71624c] dark:text-stone-400 hover:text-[#ac4218] transition-colors" href="#">Dashboard</a>
+<a class="text-[#71624c] dark:text-stone-400 hover:text-[#ac4218] transition-colors" href="#">Wallet</a>
+<a class="text-[#71624c] dark:text-stone-400 hover:text-[#ac4218] transition-colors" href="#">Profile</a>
+</nav>
+<div class="flex items-center space-x-4">
+<button class="material-symbols-outlined text-secondary hover:bg-[#f6f4ec] p-2 rounded-lg transition-all duration-200">notifications</button>
+<button class="hidden md:block px-5 py-2 text-secondary font-medium hover:bg-[#f6f4ec] rounded-lg transition-all">Login</button>
+<button class="bg-primary text-on-primary px-6 py-2 rounded-xl font-semibold scale-95 active:scale-90 transition-transform shadow-sm">Sign Up</button>
+</div>
+</div>
+<div class="bg-[#f6f4ec] dark:bg-stone-900 h-[1px] w-full"></div>
+</header>
+<main class="max-w-4xl mx-auto px-6">
+<!-- Hero Section -->
+<section class="py-24 md:py-32 flex flex-col items-center text-center">
+<div class="inline-block mb-6 px-4 py-1.5 bg-surface-container-highest rounded-full">
+<span class="font-mono-ledger text-[10px] tracking-widest text-secondary uppercase">The New Economy of Time</span>
+</div>
+<h1 class="text-6xl md:text-7xl font-editorial font-bold text-on-background leading-[1.1] mb-8">
+                Trade <span class="serif-italic font-normal">Skills</span>,<br/>Not Money
+            </h1>
+<p class="text-lg md:text-xl text-secondary max-w-xl leading-relaxed mb-10 font-body">
+                Step into an academic atelier where knowledge is the only currency. Exchange your hours of expertise for a lifetime of new perspectives.
+            </p>
+<div class="flex flex-col sm:flex-row gap-4 items-center">
+<button class="w-full sm:w-auto px-10 py-4 bg-primary text-on-primary rounded-xl font-bold shadow-lg hover:shadow-xl hover:translate-y-[-2px] transition-all">
+                    Get Started
+                </button>
+<button class="w-full sm:w-auto px-10 py-4 border border-outline-variant border-opacity-30 text-secondary rounded-xl font-bold hover:bg-surface-container transition-all">
+                    Explore Skills
+                </button>
+</div>
+<div class="mt-20 relative w-full aspect-video rounded-xl overflow-hidden shadow-2xl bg-surface-container-low group">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700 opacity-90" data-alt="Students collaborating in a warm sunlight-filled library" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAVhWiGLE1edL78m1rV9gsqSM-xmGNJiM9iMG_7_s3OAVBqFklPxd5CBhd1w8_7l8p_rwN2AWK_PnZJaUIHNfezDTLW8h36oQkfn6YxfJ88iEx3yIGg4rkTkfzbEF4at_JeKFGAJ1M5rXXxeeth8DRdEaraeHdUCtSwqEmvZzlutSSE3vWG9jRPmpitVnVG0EqiLLI88PBPhh6BPMMxUe30ZNKT-LhBdPlR3Pfk9a-SMsXRR7WtIVQeQGlQf_euf48Htd6JWZSJF5_y"/>
+<div class="absolute inset-0 bg-gradient-to-t from-on-background/40 to-transparent"></div>
+<div class="absolute bottom-6 left-6 text-left">
+<p class="font-mono-ledger text-white text-xs tracking-widest uppercase opacity-80">Community Focus</p>
+<p class="font-editorial text-2xl italic text-white">Learning is the ultimate barter.</p>
+</div>
+</div>
+</section>
+<!-- Features Bento Grid -->
+<section class="py-20">
+<div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+<!-- Card 1 -->
+<div class="bg-surface-container-low p-8 rounded-xl hover:translate-y-[-2px] transition-all duration-300 flex flex-col h-full group">
+<div class="w-12 h-12 bg-primary-container text-on-primary-container flex items-center justify-center rounded-lg mb-6 group-hover:rotate-6 transition-transform">
+<span class="material-symbols-outlined">edit_note</span>
+</div>
+<h3 class="font-editorial text-2xl font-bold mb-4">Post a Skill</h3>
+<p class="text-secondary leading-relaxed mb-8">What is your craft? Design, coding, or ancient history—list your expertise and define your value in hours.</p>
+<div class="mt-auto font-mono-ledger text-[10px] uppercase text-primary tracking-widest">Step One</div>
+</div>
+<!-- Card 2 -->
+<div class="bg-surface-container-low p-8 rounded-xl hover:translate-y-[-2px] transition-all duration-300 flex flex-col h-full group">
+<div class="w-12 h-12 bg-tertiary-container text-on-tertiary-container flex items-center justify-center rounded-lg mb-6 group-hover:rotate-6 transition-transform">
+<span class="material-symbols-outlined">event_available</span>
+</div>
+<h3 class="font-editorial text-2xl font-bold mb-4">Book a Session</h3>
+<p class="text-secondary leading-relaxed mb-8">Find a mentor or a peer. Seamlessly schedule focused time blocks for direct peer-to-peer knowledge exchange.</p>
+<div class="mt-auto font-mono-ledger text-[10px] uppercase text-tertiary tracking-widest">Step Two</div>
+</div>
+<!-- Card 3 -->
+<div class="bg-surface-container-low p-8 rounded-xl hover:translate-y-[-2px] transition-all duration-300 flex flex-col h-full group">
+<div class="w-12 h-12 bg-secondary-container text-on-secondary-container flex items-center justify-center rounded-lg mb-6 group-hover:rotate-6 transition-transform">
+<span class="material-symbols-outlined">payments</span>
+</div>
+<h3 class="font-editorial text-2xl font-bold mb-4">Earn Credits</h3>
+<p class="text-secondary leading-relaxed mb-8">No bank required. Earn time credits for every hour you teach and spend them to learn something entirely new.</p>
+<div class="mt-auto font-mono-ledger text-[10px] uppercase text-secondary tracking-widest">Step Three</div>
+</div>
+</div>
+</section>
+<!-- How It Works - Editorial Layout -->
+<section class="py-24">
+<div class="mb-16 flex flex-col md:flex-row md:items-end justify-between gap-6">
+<div>
+<span class="font-mono-ledger text-[10px] tracking-[0.2em] text-outline uppercase block mb-2">The Process</span>
+<h2 class="font-editorial text-4xl font-bold">How the Barter works</h2>
+</div>
+<div class="h-[1px] flex-grow bg-outline-variant opacity-20 hidden md:block mb-3 mx-8"></div>
+<div class="font-editorial italic text-secondary">A virtuous cycle of growth.</div>
+</div>
+<div class="space-y-24">
+<!-- Step 1 -->
+<div class="flex flex-col md:flex-row gap-12 items-center">
+<div class="w-full md:w-1/2 relative">
+<div class="absolute -top-12 -left-6 font-editorial text-[120px] text-surface-container-highest font-bold leading-none select-none">1</div>
+<div class="relative z-10 bg-surface-container rounded-xl aspect-square overflow-hidden shadow-sm">
+<img class="w-full h-full object-cover" data-alt="Close up of hands writing in a journal" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDVvwnZ0hlywGOQBNcOsGQncdtZkCbSIS0wInT7EGL1SgwSfjUMfEzfTYsiJsW8hZREaHCVQC2tKQkwTzSOEnXWRRGUILKyrNBVGf8d4BkxVn97oRDHPaw6OObBT3_t5VswLnsA5OUysQXjm-bt6CCoIbYyE1lpJ6BKU2WKsU4lzS1Ak2G8_QTQMiL4E3w1JXk85qUNyv5T4Anjgp4IndKwGHhwpflXEJPqsxDsaNTpwZVAoaz7YcUztpq5f9oqU88ukcxqkg6FREbO"/>
+</div>
+</div>
+<div class="w-full md:w-1/2">
+<h4 class="font-editorial text-3xl font-bold mb-4">List your specialized skill</h4>
+<p class="text-secondary leading-relaxed text-lg">Our ledger system allows you to define exactly what you can offer. From <span class="text-primary italic">Quantum Physics</span> to <span class="text-primary italic">Sourdough Baking</span>, your time is valuable. Set your availability and let the community find your craft.</p>
+</div>
+</div>
+<!-- Step 2 -->
+<div class="flex flex-col md:flex-row-reverse gap-12 items-center">
+<div class="w-full md:w-1/2 relative">
+<div class="absolute -top-12 -right-6 font-editorial text-[120px] text-surface-container-highest font-bold leading-none select-none">2</div>
+<div class="relative z-10 bg-surface-container rounded-xl aspect-square overflow-hidden shadow-sm">
+<img class="w-full h-full object-cover" data-alt="People interacting in a high-end coworking space" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDxOUG1-Dl7qr-tC-Z-W10WOicrePKLtiVgsEDj7fCVyDNXenkvIt1VPN4-kcRZLMIEjjPzge0qobH5nURhwEdgFU1bQMUO2TQHztmLXzv8sP2MqZCT2z1-c8d_8_k9Z10AOHSG8NvZWt-oIazTV8N0Ms0LWRYAD_U-qphVZrfHOl86wIkVexf_9moE0uCj92T82bxb0--zoC8jrAQAneXcyyZg7u-A8Ek3hlE5zWD-R-oEhI7vDqXM3JaVr9soXdnxLmQbPLnInaDP"/>
+</div>
+</div>
+<div class="w-full md:w-1/2">
+<h4 class="font-editorial text-3xl font-bold mb-4">Accept or book sessions</h4>
+<p class="text-secondary leading-relaxed text-lg">Browse the Atelier's catalog of expertise. When you find a skill you need, request a session. Alternatively, receive notifications when a peer wishes to learn from you. Confirm the time and connect via our secure learning portal.</p>
+</div>
+</div>
+<!-- Step 3 -->
+<div class="flex flex-col md:flex-row gap-12 items-center">
+<div class="w-full md:w-1/2 relative">
+<div class="absolute -top-12 -left-6 font-editorial text-[120px] text-surface-container-highest font-bold leading-none select-none">3</div>
+<div class="relative z-10 bg-surface-container rounded-xl aspect-square overflow-hidden shadow-sm">
+<img class="w-full h-full object-cover" data-alt="Minimalist abstract representation of time and value" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDV_zVOgLMqd5o-UQjGbP1m1xzV01qLvqpVHhu9INywY3GaHvO5L7YF5yhrFfCahQHngIuiY1eAMHf191upSDW9fUJy9VAQM37SWoF1V9ETtic7KcEu_8bvTjPrNYEs_DFMJ1XSuk_-J7LKBMDJWRBEUQejkCrjwio4rr7aCZPLuP9INTP20AJzWbPE1Em8_JR1Ek6NWXXmOkeqnOI0KP9FTQfctmGwPr4Aa_eu1-BHhRRUIMC0kKinEvb4Jot3PSfco2J5VtIjdYfZ"/>
+</div>
+</div>
+<div class="w-full md:w-1/2">
+<h4 class="font-editorial text-3xl font-bold mb-4">Earn and spend your credits</h4>
+<p class="text-secondary leading-relaxed text-lg">For every hour you contribute, you earn <span class="font-mono-ledger text-primary font-bold">1.0 TIME CREDIT</span>. This is your passport to the rest of the ecosystem. No inflation, no interest, just the pure exchange of human potential.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- CTA Section -->
+<section class="py-20 mb-20 bg-surface-container-highest rounded-xl px-8 md:px-16 text-center">
+<h2 class="font-editorial text-4xl font-bold mb-6">Ready to join the atelier?</h2>
+<p class="text-secondary mb-10 max-w-lg mx-auto">Start your journey today and receive 2 hours of complimentary credits to begin your first barter.</p>
+<button class="bg-primary text-on-primary px-12 py-4 rounded-xl font-bold shadow-lg hover:shadow-xl transition-all">Create Free Account</button>
+</section>
+</main>
+<!-- Footer -->
+<footer class="w-full rounded-t-[16px] bg-[#fcf9f3] dark:bg-stone-900">
+<div class="flex flex-col items-center py-12 px-6 space-y-6 w-full max-w-7xl mx-auto">
+<div class="font-['Playfair_Display'] italic text-stone-600 dark:text-stone-400 text-3xl">
+                ContribuX
+            </div>
+<div class="flex flex-col items-center gap-4">
+<p class="font-editorial italic text-secondary opacity-60 max-w-md text-center">"The only thing more valuable than what you know, is the time you take to share it."</p>
+<div class="h-12 w-[1px] bg-outline-variant opacity-20"></div>
+</div>
+<nav class="flex flex-wrap justify-center gap-8 font-['DM_Sans'] text-sm tracking-wide">
+<a class="text-[#818178] dark:text-stone-500 hover:text-[#ac4218] transition-colors" href="#">About</a>
+<a class="text-[#818178] dark:text-stone-500 hover:text-[#ac4218] transition-colors" href="#">Contact</a>
+<a class="text-[#818178] dark:text-stone-500 hover:text-[#ac4218] transition-colors" href="#">Terms</a>
+<a class="text-[#818178] dark:text-stone-500 hover:text-[#ac4218] transition-colors" href="#">Privacy</a>
+</nav>
+<div class="font-['DM_Sans'] text-xs text-[#818178] dark:text-stone-500 mt-8">
+                © 2024 ContribuX. The Academic Atelier.
+            </div>
+</div>
+</footer>
+</body></html>

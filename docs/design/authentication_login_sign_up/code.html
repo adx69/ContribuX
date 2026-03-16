@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Login &amp; Sign Up | ContribuX</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;1,400;1,700&amp;family=DM+Sans:wght@400;500;700&amp;family=DM+Mono&amp;family=Newsreader:ital,wght@0,400;0,700;1,400&amp;family=Plus+Jakarta+Sans:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              colors: {
+                "surface-container-highest": "#eae9dd",
+                "surface-bright": "#fffcf7",
+                "outline": "#818178",
+                "on-error-container": "#65000b",
+                "surface-container-lowest": "#ffffff",
+                "on-secondary-fixed-variant": "#6d5f48",
+                "on-primary-fixed-variant": "#7f2700",
+                "secondary-fixed-dim": "#eedabe",
+                "on-primary": "#ffffff",
+                "on-tertiary-fixed-variant": "#4d694e",
+                "tertiary-container": "#d6f7d4",
+                "secondary-dim": "#645640",
+                "tertiary-fixed-dim": "#c8e8c6",
+                "outline-variant": "#babaaf",
+                "on-secondary": "#ffffff",
+                "on-secondary-fixed": "#50432e",
+                "surface-variant": "#eae9dd",
+                "primary": "#ac4218",
+                "surface-container": "#f6f4ec",
+                "secondary-container": "#fde8cb",
+                "on-primary-container": "#702100",
+                "on-primary-fixed": "#4d1400",
+                "primary-dim": "#9c370b",
+                "surface-container-low": "#fcf9f3",
+                "error-container": "#f56965",
+                "inverse-on-surface": "#9e9d98",
+                "on-background": "#373831",
+                "surface-container-high": "#f0eee5",
+                "surface-dim": "#e3e3d6",
+                "inverse-surface": "#0e0e0c",
+                "error-dim": "#70030f",
+                "on-tertiary": "#ffffff",
+                "on-secondary-container": "#63553f",
+                "inverse-primary": "#fe7e4f",
+                "surface": "#fffcf7",
+                "error": "#b33938",
+                "tertiary-fixed": "#d6f7d4",
+                "surface-tint": "#ac4218",
+                "primary-fixed": "#ffad91",
+                "on-tertiary-fixed": "#314d34",
+                "secondary-fixed": "#fde8cb",
+                "on-surface": "#373831",
+                "on-tertiary-container": "#435f45",
+                "background": "#fffcf7",
+                "secondary": "#71624c",
+                "primary-fixed-dim": "#ff9974",
+                "primary-container": "#ffad91",
+                "tertiary": "#4f6b50",
+                "on-error": "#ffffff",
+                "on-surface-variant": "#64655c",
+                "tertiary-dim": "#435f45"
+              },
+              fontFamily: {
+                "headline": ["Playfair Display", "serif"],
+                "body": ["DM Sans", "sans-serif"],
+                "label": ["DM Mono", "monospace"],
+                "brand": ["Newsreader", "serif"]
+              },
+              borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "16px", "full": "9999px"},
+            },
+          },
+        }
+      </script>
+<style>.material-symbols-outlined {
+    font-variation-settings: "FILL" 0, "wght" 400, "GRAD" 0, "opsz" 24
+    }
+body {
+    background-color: #fffcf7;
+    background-image: radial-gradient(rgba(26, 18, 8, 0.03) 1px, transparent 0);
+    background-size: 24px 24px
+    }
+.editorial-shadow {
+    box-shadow: 0 12px 32px rgba(26, 18, 8, 0.06)
+    }
+.grain-overlay {
+    pointer-events: none;
+    position: fixed;
+    inset: 0;
+    z-index: 99;
+    background-image: url(https://lh3.googleusercontent.com/aida-public/AB6AXuCEGerLGNRzVqvunNkc8606th1CFr80yZvdK-8LeEyJU-PwpJm0-M7xcTHkrb3binr5QtUkeK9njDkeZZ5voTDgmqMGr5KDk20ILq5BN9Wk7WOnndYe9EiIam5JiqCVCGNrbex5SzaSHrdSSAoGFR34G0E6_kEWf5dPVWk6A5gYaer0Ytn3NiivfoK25oo_d2Rcc-z6hYKN5O6U7_PylqN_mVqGpG4V838JR1XdSjEdw9R5YZFWu1d_VbSaJfZ-x5xnIjaZ-lT-QEHU);
+    opacity: 0.03
+    }</style>
+</head>
+<body class="font-body text-on-background antialiased overflow-x-hidden">
+<div class="grain-overlay"></div>
+<main class="min-h-screen flex flex-col md:flex-row">
+<!-- Left Side: Editorial Content -->
+<section class="hidden md:flex md:w-1/2 lg:w-3/5 bg-surface-container relative overflow-hidden items-center justify-center p-12 lg:p-24">
+<div class="absolute inset-0 z-0">
+<img alt="Students collaborating in a classic library setting" class="w-full h-full object-cover opacity-60 mix-blend-multiply grayscale" data-alt="Students studying together in a warm academic environment" src="https://lh3.googleusercontent.com/aida-public/AB6AXuADGs0QmT_X8R-n34PuXKreGVu39qq9fVTmottSGaIFaMwdMkraq8v0ZHgv3h0SvVNHL8UF2m-35KYRseziZHMJlRvbSSZJW48zske8NYzHlr3HY5tUlTnYytdstRz8lYlErlt0OWYTtLCdHzZbxjv6WRVf9ebwUeirfb6kGDDGGpDWY5ByfdK9j4OTAR7z3fn41576w_OS_L1_JMU6BDzaMwoMjFXaDQafY3EOxs75lES3YivuqkWeSu8mtog8dDjT3zkRNQ791HyZ"/>
+<div class="absolute inset-0 bg-gradient-to-t from-surface-container via-transparent to-transparent"></div>
+</div>
+<div class="relative z-10 max-w-lg">
+<span class="font-label text-xs tracking-[0.2em] text-primary uppercase mb-6 block">The Academic Atelier</span>
+<h1 class="font-headline text-5xl lg:text-7xl font-bold leading-tight mb-8 text-on-background">
+                    Exchange your <span class="italic font-normal">knowledge</span> for <span class="italic font-normal">time</span>.
+                </h1>
+<p class="text-secondary text-xl lg:text-2xl font-light leading-relaxed max-w-md">
+                    ContribuX is the premium ledger for intellectual bartering. Join a community of scholars, creators, and mentors.
+                </p>
+<div class="mt-16 flex items-center gap-4">
+<div class="flex -space-x-3">
+<img class="w-10 h-10 rounded-full border-2 border-surface" data-alt="User avatar 1" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCrbvE9nZ3u7fhYfao1VNSmEP1xWP32x4SFcT4u1SJerFEPrYx5tOVXHq3hzWEFpp4JRvD9DtApOdO6wGucO72DukLy9i559cnTcI9S9HhQc87g2Gkyx_93Wddii9Yw6-XjBZPPJ9XoGlbJhb334Ne34qMgtzungpyihJjo-cEOIr6qTmG6nFr69fTKTZGy7yq3z-DzgMohoTaxS9hpfsUegGJuCaQZALeKcmvbSZmS5MhZwvQnd7_fXGXZnc7ViTadBOLJsHTvlmB0"/>
+<img class="w-10 h-10 rounded-full border-2 border-surface" data-alt="User avatar 2" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC7qtdlE3f9SdVNHi-1pwhUSL_kNt7yUHz35PWp0axFqPU7W6OVX_bNtHCHh2NOcKhbvJAQbAe_lE9RhCzdBoMj4YGitoCQyWLFKdHJvD2-51h2KMBYYDyqItcMNf-RfK_VJzHBjgZI4qdY1-DsOOjHtAIw0no1SgPdURa2DiUbgJZHWkRkR3VQi-fo0UyxD9gsQdV-6H6W2Nt9EhOvwvLPakhPwx2jl9nDtYVXwS-uoLg_bR5tOaGpEgBs6LqbNygWXKZxsDDf4aDa"/>
+<img class="w-10 h-10 rounded-full border-2 border-surface" data-alt="User avatar 3" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBFNHwY0yiBGN9tsyZYxNPC16VIkPatoRV-JeAddHZBPtVxfao2WoHqkYE4tAonnh7UPyp7OW6jkEjnLTWAKY-3RKTmBm5reTlC_dNVDzg8oxOQ7RzGLhjjvwZT-BKcxb86wBLNCbieWKlSHrw8y90smma3LIVjl905ZwDVyRKI9zfzJmmpC3Yn1BR4VkPqeur7r6GbN9sjM5lAXVW8_ei1sn4gg_gDT_9Hogp8JjON8SZOQJKkqFRBAJhWltjQ_OeAZrw3HKSBMrBs"/>
+</div>
+<span class="text-sm font-medium text-on-surface-variant italic">+2,400 members exchanging today</span>
+</div>
+</div>
+<div class="absolute bottom-12 left-12 right-12 flex justify-between items-end border-t border-outline-variant/20 pt-8">
+<div class="font-brand text-2xl font-bold text-on-background">ContribuX</div>
+<div class="font-label text-[10px] tracking-widest text-outline uppercase">Established MMXXIV</div>
+</div>
+</section>
+<!-- Right Side: Interaction (Login/Signup Form) -->
+<section class="flex-1 flex flex-col justify-center items-center bg-surface p-8 lg:p-16 relative">
+<div class="md:hidden absolute top-8 left-8 font-brand text-2xl font-bold text-on-background">ContribuX</div>
+<div class="w-full max-w-[420px]">
+<div class="mb-10 text-center md:text-left">
+<h2 class="font-headline text-3xl font-bold mb-2">Welcome back</h2>
+<p class="text-on-surface-variant">Sign in to manage your time credits and connections.</p>
+</div>
+<!-- SSO Options -->
+<div class="grid grid-cols-2 gap-4 mb-8">
+<button class="flex items-center justify-center gap-3 py-3 px-4 bg-surface-container-low border border-outline-variant/15 rounded-xl hover:bg-surface-container-lowest transition-all duration-300 editorial-shadow active:scale-95">
+<img alt="Google" class="w-4 h-4" data-alt="Google logo icon" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCXsjB1NNArxBcPzLKn2eVKPiuPlxUxMJWnSIYAOXMx4-2IWQlS-QOZ-kMdbTQO0XOu-UZL4Pt86EXQ8mgmJODRQU7NQEgGfEqToGf8jAZ7OGa7E9i6eV2UCiZmbGZ2DjrQJrRwYl0N-aovT28-2-WClrQIDOnYJu5InL9Vc-1Lr2baoUUIVB5KNpTUINiBILLS9-T0x4ip8Gd0G4QOBIPfJV9yr6zw5Ihx3TJtCrp4WWFvOhGwJtlhJceZkijt9h5SMqrJNvK0kdl7"/>
+<span class="text-sm font-medium">Google</span>
+</button>
+<button class="flex items-center justify-center gap-3 py-3 px-4 bg-surface-container-low border border-outline-variant/15 rounded-xl hover:bg-surface-container-lowest transition-all duration-300 editorial-shadow active:scale-95">
+<span class="material-symbols-outlined text-lg">school</span>
+<span class="text-sm font-medium">Edu SSO</span>
+</button>
+</div>
+<div class="relative flex items-center py-6">
+<div class="flex-grow border-t border-outline-variant/20"></div>
+<span class="flex-shrink mx-4 font-label text-[10px] text-outline tracking-widest uppercase">Or via Ledger</span>
+<div class="flex-grow border-t border-outline-variant/20"></div>
+</div>
+<!-- Form -->
+<form class="space-y-6">
+<div class="space-y-1.5">
+<label class="font-label text-[10px] tracking-widest uppercase text-outline ml-1" for="email">Email Address</label>
+<input class="w-full bg-surface-container-low border-b border-outline/20 border-t-0 border-x-0 focus:ring-0 focus:border-primary transition-all duration-300 px-4 py-3 rounded-t-lg placeholder:text-outline-variant/60" id="email" placeholder="dean.morrow@university.edu" type="email"/>
+</div>
+<div class="space-y-1.5">
+<div class="flex justify-between items-center px-1">
+<label class="font-label text-[10px] tracking-widest uppercase text-outline" for="password">Secret Passcode</label>
+<a class="text-[10px] font-label tracking-widest uppercase text-primary hover:text-primary-dim transition-colors" href="#">Forgot?</a>
+</div>
+<div class="relative">
+<input class="w-full bg-surface-container-low border-b border-outline/20 border-t-0 border-x-0 focus:ring-0 focus:border-primary transition-all duration-300 px-4 py-3 rounded-t-lg placeholder:text-outline-variant/60" id="password" placeholder="••••••••" type="password"/>
+<button class="absolute right-3 top-1/2 -translate-y-1/2 text-outline-variant hover:text-on-surface-variant" type="button">
+<span class="material-symbols-outlined text-sm">visibility_off</span>
+</button>
+</div>
+</div>
+<div class="flex items-center gap-3 px-1 pt-2">
+<input class="w-4 h-4 rounded border-outline-variant/30 text-primary focus:ring-primary/20" id="remember" type="checkbox"/>
+<label class="text-xs text-on-surface-variant" for="remember">Stay authenticated for 30 sessions</label>
+</div>
+<button class="w-full bg-primary hover:bg-primary-dim text-on-primary py-4 rounded-xl font-medium tracking-wide editorial-shadow active:scale-[0.98] transition-all duration-300 mt-4 flex items-center justify-center gap-2">
+                        Enter the Atelier
+                        <span class="material-symbols-outlined text-sm">arrow_forward</span>
+</button>
+</form>
+<div class="mt-10 text-center">
+<p class="text-sm text-on-surface-variant">
+                        First time visiting? 
+                        <a class="text-primary font-bold hover:underline ml-1" href="#">Establish an account</a>
+</p>
+</div>
+<!-- Footer for Mobile -->
+<div class="mt-16 md:hidden text-center">
+<p class="font-label text-[10px] tracking-widest text-outline uppercase">© 2024 ContribuX. The Academic Atelier.</p>
+</div>
+</div>
+</section>
+</main>
+<!-- Contextual "Need Help" Bubble -->
+<div class="fixed bottom-8 right-8 z-50">
+<button class="bg-surface-container-highest/80 backdrop-blur-md p-4 rounded-full editorial-shadow hover:bg-surface-container-highest transition-all group active:scale-90 border border-outline-variant/10">
+<span class="material-symbols-outlined text-secondary group-hover:text-primary transition-colors">help_center</span>
+</button>
+</div>
+</body></html>

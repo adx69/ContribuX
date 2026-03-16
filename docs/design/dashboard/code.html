@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>ContribuX Dashboard - Aditya</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400;1,700&amp;family=DM+Sans:wght@400;500;700&amp;family=DM+Mono:wght@400;500&amp;family=Newsreader:ital,wght@0,400;0,700;1,400&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "surface-container": "#f6f4ec",
+              "outline": "#818178",
+              "tertiary": "#4f6b50",
+              "surface-container-lowest": "#ffffff",
+              "on-primary-fixed": "#4d1400",
+              "secondary-dim": "#645640",
+              "surface-container-highest": "#eae9dd",
+              "surface-tint": "#ac4218",
+              "on-primary-fixed-variant": "#7f2700",
+              "secondary-fixed-dim": "#eedabe",
+              "background": "#fffcf7",
+              "on-primary-container": "#702100",
+              "tertiary-fixed-dim": "#c8e8c6",
+              "on-error": "#ffffff",
+              "inverse-on-surface": "#9e9d98",
+              "surface-dim": "#e3e3d6",
+              "inverse-primary": "#fe7e4f",
+              "error-dim": "#70030f",
+              "error": "#b33938",
+              "on-error-container": "#65000b",
+              "primary-dim": "#9c370b",
+              "secondary-container": "#fde8cb",
+              "surface-container-high": "#f0eee5",
+              "surface-variant": "#eae9dd",
+              "surface": "#fffcf7",
+              "primary-fixed-dim": "#ff9974",
+              "on-surface-variant": "#64655c",
+              "primary": "#ac4218",
+              "error-container": "#f56965",
+              "on-tertiary-fixed": "#314d34",
+              "inverse-surface": "#0e0e0c",
+              "on-tertiary-container": "#435f45",
+              "on-tertiary": "#ffffff",
+              "surface-bright": "#fffcf7",
+              "secondary": "#71624c",
+              "tertiary-fixed": "#d6f7d4",
+              "tertiary-container": "#d6f7d4",
+              "primary-fixed": "#ffad91",
+              "on-secondary-container": "#63553f",
+              "on-secondary-fixed-variant": "#6d5f48",
+              "primary-container": "#ffad91",
+              "on-background": "#373831",
+              "surface-container-low": "#fcf9f3",
+              "outline-variant": "#babaaf",
+              "on-secondary-fixed": "#50432e",
+              "tertiary-dim": "#435f45",
+              "on-surface": "#373831",
+              "secondary-fixed": "#fde8cb",
+              "on-primary": "#ffffff",
+              "on-tertiary-fixed-variant": "#4d694e",
+              "on-secondary": "#ffffff"
+            },
+            fontFamily: {
+              "headline": ["Playfair Display", "serif"],
+              "body": ["Plus Jakarta Sans", "sans-serif"],
+              "label": ["DM Mono", "monospace"],
+              "editorial": ["Newsreader", "serif"]
+            },
+            borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "12px", "2xl": "16px", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>
+      body {
+        background-color: #fffcf7;
+        background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.65' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)'/%3E%3C/svg%3E");
+        background-repeat: repeat;
+        background-size: 150px 150px;
+        background-attachment: fixed;
+        opacity: 0.98;
+      }
+      .grain-overlay {
+        position: fixed;
+        top: 0; left: 0; width: 100%; height: 100%;
+        pointer-events: none;
+        z-index: 9999;
+        opacity: 0.03;
+        background: #1a1208;
+      }
+      .material-symbols-outlined {
+        font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+      }
+    </style>
+</head>
+<body class="text-on-background font-body">
+<div class="grain-overlay"></div>
+<!-- Navigation Shell -->
+<nav class="sticky top-0 z-50 bg-[#fffcf7] dark:bg-stone-950 backdrop-blur-md bg-opacity-90 shadow-sm dark:shadow-none docked full-width">
+<div class="flex justify-between items-center w-full px-8 py-4 max-w-7xl mx-auto">
+<div class="text-2xl font-bold font-['Playfair_Display'] text-[#373831] dark:text-[#fcf9f3]">ContribuX</div>
+<div class="hidden md:flex items-center space-x-8 font-['Newsreader'] italic text-lg tracking-tight">
+<a class="text-[#71624c] dark:text-stone-400 hover:text-[#ac4218] transition-colors" href="#">Home</a>
+<a class="text-[#71624c] dark:text-stone-400 hover:text-[#ac4218] transition-colors" href="#">Explore Skills</a>
+<a class="text-[#ac4218] border-b-2 border-[#ac4218] pb-1 font-semibold" href="#">Dashboard</a>
+<a class="text-[#71624c] dark:text-stone-400 hover:text-[#ac4218] transition-colors" href="#">Wallet</a>
+<a class="text-[#71624c] dark:text-stone-400 hover:text-[#ac4218] transition-colors" href="#">Profile</a>
+</div>
+<div class="flex items-center space-x-4">
+<button class="material-symbols-outlined text-[#71624c] p-2 hover:bg-[#f6f4ec] rounded-lg transition-all scale-95 active:scale-90" data-icon="notifications">notifications</button>
+<div class="w-10 h-10 rounded-full bg-surface-container-highest overflow-hidden border border-outline-variant/20">
+<img alt="User avatar" class="w-full h-full object-cover" data-alt="Portrait of a young man with a friendly smile" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC1Gu-rswntuX-TDDFlU_NQ4UNPZ4sncCCxjuhkCPC6uFHAyw841akbfr4gnnPBPz0ZrJBxhSB6porZP1JVIeVtP7V9GaCYTHHe7JyKyuvsL-id-SiRHfTEDaOjuGf_ZLkEnEvAWuzM1z7gBDjC01gILmZzmXJH-de4xbj2XeNfDecM6n0uX2UlgNvz7QeP8Hq9UiCQI8XbTU_YQrD80morhQKB7TPZIm4eMPrkZr-oJVpp2i07EOADDf-_XMpHzhSRjGfR-AAxUvvL"/>
+</div>
+</div>
+</div>
+<div class="bg-[#f6f4ec] dark:bg-stone-900 h-[1px] w-full"></div>
+</nav>
+<main class="max-w-[960px] mx-auto px-6 py-12 space-y-12">
+<!-- Welcome Header -->
+<header class="space-y-2">
+<h1 class="text-5xl font-headline font-bold text-on-background leading-tight">
+                Welcome back, <span class="italic font-normal">Aditya 👋</span>
+</h1>
+<p class="text-secondary font-editorial text-xl italic">Ready to exchange your knowledge for time?</p>
+</header>
+<!-- Bento Layout: Wallet & Quick Stats -->
+<div class="grid grid-cols-1 md:grid-cols-12 gap-6">
+<!-- Credit Balance Hero Card -->
+<div class="md:col-span-8 bg-surface-container-lowest rounded-2xl p-8 shadow-[0px_12px_32px_rgba(26,18,8,0.06)] relative overflow-hidden group border-l-4 border-primary">
+<div class="relative z-10 flex flex-col h-full justify-between">
+<div>
+<span class="font-label text-xs tracking-[0.2em] text-outline">CURRENT BALANCE</span>
+<div class="flex items-baseline space-x-2 mt-2">
+<span class="text-7xl font-headline font-bold text-on-background">12.5</span>
+<span class="text-2xl font-editorial italic text-primary">Credits</span>
+</div>
+</div>
+<div class="flex space-x-4 mt-8">
+<button class="bg-primary text-on-primary px-8 py-3 rounded-2xl font-medium shadow-lg hover:translate-y-[-2px] transition-all duration-200 active:scale-95">
+                            View Wallet
+                        </button>
+<button class="bg-transparent border border-outline-variant/30 text-secondary px-8 py-3 rounded-2xl font-medium hover:bg-surface-container transition-all active:scale-95">
+                            Earn Credits
+                        </button>
+</div>
+</div>
+<!-- Abstract Background Element -->
+<div class="absolute -right-12 -bottom-12 w-48 h-48 bg-primary/5 rounded-full blur-3xl group-hover:bg-primary/10 transition-colors duration-500"></div>
+</div>
+<!-- Mini Insight Card -->
+<div class="md:col-span-4 bg-surface-container-high rounded-2xl p-6 flex flex-col justify-center space-y-4">
+<div class="space-y-1">
+<span class="font-label text-[10px] tracking-widest text-secondary block">LIFETIME EARNED</span>
+<span class="text-3xl font-label text-on-background">48.0 <span class="text-sm">HRS</span></span>
+</div>
+<div class="w-full h-[1px] bg-outline-variant/20"></div>
+<div class="space-y-1">
+<span class="font-label text-[10px] tracking-widest text-secondary block">COMMUNITY RANK</span>
+<span class="text-xl font-editorial italic text-on-background">Artisan Contributor</span>
+</div>
+</div>
+</div>
+<!-- Active Listings Section -->
+<section class="space-y-6">
+<div class="flex justify-between items-end">
+<h2 class="text-2xl font-headline font-bold text-on-background">Active Listings</h2>
+<a class="text-primary font-medium text-sm border-b border-primary/20 hover:border-primary transition-all" href="#">Create New Listing</a>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+<!-- Listing Card 1 -->
+<div class="bg-surface-container-low rounded-2xl p-6 hover:shadow-md transition-all duration-300 group border-l-4 border-tertiary">
+<div class="flex justify-between items-start mb-4">
+<span class="bg-tertiary/10 text-tertiary font-label text-[10px] px-3 py-1 rounded-full uppercase tracking-tighter">Active</span>
+<span class="font-label text-sm text-on-background">1.0 <span class="text-[10px] text-outline">CR/HR</span></span>
+</div>
+<h3 class="text-xl font-headline font-bold mb-2 group-hover:text-primary transition-colors">Python for Beginners</h3>
+<p class="text-secondary text-sm leading-relaxed mb-4">Teaching core fundamentals, data structures, and simple automation scripts.</p>
+<div class="flex items-center space-x-2">
+<span class="material-symbols-outlined text-sm text-outline">calendar_today</span>
+<span class="text-[11px] font-label text-outline uppercase tracking-wider">3 Bookings this week</span>
+</div>
+</div>
+<!-- Listing Card 2 -->
+<div class="bg-surface-container-low rounded-2xl p-6 hover:shadow-md transition-all duration-300 group border-l-4 border-secondary">
+<div class="flex justify-between items-start mb-4">
+<span class="bg-secondary/10 text-secondary font-label text-[10px] px-3 py-1 rounded-full uppercase tracking-tighter">Active</span>
+<span class="font-label text-sm text-on-background">1.5 <span class="text-[10px] text-outline">CR/HR</span></span>
+</div>
+<h3 class="text-xl font-headline font-bold mb-2 group-hover:text-primary transition-colors">UI Design Critique</h3>
+<p class="text-secondary text-sm leading-relaxed mb-4">Portfolio reviews and detailed feedback on visual hierarchy and UX flows.</p>
+<div class="flex items-center space-x-2">
+<span class="material-symbols-outlined text-sm text-outline">calendar_today</span>
+<span class="text-[11px] font-label text-outline uppercase tracking-wider">1 Booking pending</span>
+</div>
+</div>
+</div>
+</section>
+<!-- Pending Bookings & Recent Activity Split -->
+<div class="grid grid-cols-1 lg:grid-cols-5 gap-12">
+<!-- Pending Bookings -->
+<div class="lg:col-span-2 space-y-6">
+<h2 class="text-2xl font-headline font-bold text-on-background">Pending Requests</h2>
+<div class="space-y-4">
+<!-- Request 1 -->
+<div class="bg-surface-container-lowest rounded-2xl p-5 shadow-sm space-y-4">
+<div class="flex items-center space-x-4">
+<img alt="User" class="w-12 h-12 rounded-full object-cover" data-alt="Portrait of a woman with long dark hair" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA3KjFMPWbPvfuBlVgAXeUS5cqWfRthRGdwjEempWwv4xOzma6-HjsdHOWtJkNpQyG0GZiiY9c4BB1sg6_CmFTQliKEIzuLbrd8Kf-Dxhqjr37q3kOm9h7iGb3tcXDQ7xz3DfnoYwhBDaxN1VRglpab8V7Kh0wo4r0u8VIT1arnrXdCglf3qsHwCG3aEydB_7s8AxRLZqrlw2N8M_Xeq3tsD0dEn2do6rlXVTTSQTRNDW8S_7YFQuH9u0Bi2LZ4ZQ0idcEcmIC_USLP"/>
+<div>
+<h4 class="font-bold text-on-background">Elena Gilbert</h4>
+<p class="text-xs text-secondary font-editorial italic">Python Tutoring • 2.0 Hrs</p>
+</div>
+</div>
+<div class="grid grid-cols-2 gap-3">
+<button class="bg-surface-container text-tertiary text-xs font-bold py-2 rounded-xl hover:bg-tertiary hover:text-white transition-all">Accept</button>
+<button class="bg-surface-container text-error text-xs font-bold py-2 rounded-xl hover:bg-error hover:text-white transition-all">Decline</button>
+</div>
+</div>
+<!-- Request 2 -->
+<div class="bg-surface-container-lowest rounded-2xl p-5 shadow-sm space-y-4">
+<div class="flex items-center space-x-4">
+<img alt="User" class="w-12 h-12 rounded-full object-cover" data-alt="Portrait of a man with glasses and a beard" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAvg_Teb4SJevYgKSfkR8k1eXEMTvCqxtfghdcdY7HWUMj4GUyvMk-1_QIIGlzRf6dWLRaj9s-x6NsmIKKpRpQ5l3KWqPoaGSY1qZ4lDWL2bM2HXJl-7nMbYo4ofI1A40jPzL_DXdzFk7a0pJN3DA9vDq_1BmFkFDNOtTQh4zlwtKfcOAYUjwkHC-TgzP9bftXMcbgHnoxI7f3ku_FubCX4JZYRpUaJOyaEKX8RyifGa_OyH18kvc7s3CiWqur1rcD6XKR9beJ-A3ef"/>
+<div>
+<h4 class="font-bold text-on-background">Marcus Thorne</h4>
+<p class="text-xs text-secondary font-editorial italic">UI Critique • 1.0 Hr</p>
+</div>
+</div>
+<div class="grid grid-cols-2 gap-3">
+<button class="bg-surface-container text-tertiary text-xs font-bold py-2 rounded-xl hover:bg-tertiary hover:text-white transition-all">Accept</button>
+<button class="bg-surface-container text-error text-xs font-bold py-2 rounded-xl hover:bg-error hover:text-white transition-all">Decline</button>
+</div>
+</div>
+</div>
+</div>
+<!-- Recent Transactions -->
+<div class="lg:col-span-3 space-y-6">
+<h2 class="text-2xl font-headline font-bold text-on-background">Recent Ledger</h2>
+<div class="overflow-hidden rounded-2xl bg-surface-container-low">
+<table class="w-full text-left border-collapse">
+<thead class="bg-surface-container-high">
+<tr>
+<th class="p-4 font-label text-[10px] tracking-widest text-secondary">DATE</th>
+<th class="p-4 font-label text-[10px] tracking-widest text-secondary">ACTIVITY</th>
+<th class="p-4 font-label text-[10px] tracking-widest text-secondary text-right">CREDITS</th>
+</tr>
+</thead>
+<tbody class="divide-y divide-outline-variant/10">
+<tr class="hover:bg-surface-container transition-colors">
+<td class="p-4 text-xs font-label text-outline">OCT 24</td>
+<td class="p-4">
+<div class="font-medium text-on-background">Philosophy Intro</div>
+<div class="text-[10px] text-secondary">Exchange with Sofia V.</div>
+</td>
+<td class="p-4 text-right font-label text-error font-medium">-1.50</td>
+</tr>
+<tr class="hover:bg-surface-container transition-colors">
+<td class="p-4 text-xs font-label text-outline">OCT 22</td>
+<td class="p-4">
+<div class="font-medium text-on-background">Python Workshop</div>
+<div class="text-[10px] text-secondary">Exchange with Leo K.</div>
+</td>
+<td class="p-4 text-right font-label text-tertiary font-medium">+2.00</td>
+</tr>
+<tr class="hover:bg-surface-container transition-colors">
+<td class="p-4 text-xs font-label text-outline">OCT 20</td>
+<td class="p-4">
+<div class="font-medium text-on-background">Logo Concept</div>
+<div class="text-[10px] text-secondary">Exchange with Sarah J.</div>
+</td>
+<td class="p-4 text-right font-label text-tertiary font-medium">+1.00</td>
+</tr>
+</tbody>
+</table>
+</div>
+<div class="text-center">
+<button class="text-secondary font-label text-[10px] tracking-[0.2em] uppercase hover:text-primary transition-colors">Download Statement (PDF)</button>
+</div>
+</div>
+</div>
+</main>
+<!-- Footer Shell -->
+<footer class="bg-[#fcf9f3] dark:bg-stone-900 w-full rounded-t-[16px] tonal-shift-level-1 mt-20">
+<div class="flex flex-col items-center py-12 px-6 space-y-6 w-full max-w-7xl mx-auto">
+<div class="font-['Playfair_Display'] italic text-stone-600 dark:text-stone-400 text-xl">ContribuX</div>
+<div class="flex space-x-8 font-['DM_Sans'] text-sm tracking-wide">
+<a class="text-[#818178] dark:text-stone-500 hover:text-[#ac4218] transition-colors" href="#">About</a>
+<a class="text-[#818178] dark:text-stone-500 hover:text-[#ac4218] transition-colors" href="#">Contact</a>
+<a class="text-[#818178] dark:text-stone-500 hover:text-[#ac4218] transition-colors" href="#">Terms</a>
+<a class="text-[#818178] dark:text-stone-500 hover:text-[#ac4218] transition-colors" href="#">Privacy</a>
+</div>
+<p class="text-[#818178] dark:text-stone-500 text-xs font-label">© 2024 ContribuX. The Academic Atelier.</p>
+</div>
+</footer>
+</body></html>
