@@ -1,0 +1,37 @@
+[
+  {
+    "id": "cm7qwx1230000abcde1",
+    "name": "Aditya",
+    "email": "aditya@example.com",
+    "department": "Computer Science",
+    "bio": "Full-stack dev exploring AI."
+  },
+  {
+    "id": "cm7qwx1230000abcde2",
+    "name": "Vidya",
+    "email": "vidya@example.com",
+    "department": "Mathematics",
+    "bio": "Math major, loves algorithms."
+  },
+  {
+    "id": "cm7qwx1230000abcde3",
+    "name": "Sarthak",
+    "email": "sarthak@example.com",
+    "department": "Physics",
+    "bio": "Solving real-world problems with physics."
+  },
+  {
+    "id": "cm7qwx1230000abcde4",
+    "name": "Shilpi",
+    "email": "shilpi@example.com",
+    "department": "Design",
+    "bio": "UI/UX enthusiast."
+  },
+  {
+    "id": "cm7qwx1230000abcde5",
+    "name": "Insha",
+    "email": "insha@example.com",
+    "department": "Literature",
+    "bio": "Wordsmith and avid reader."
+  }
+]
